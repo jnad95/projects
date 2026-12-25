@@ -18,6 +18,14 @@
       "accent": "#a78bfa",
       "featured": true
     },
+    "resume-themes": {
+      "title": "Resume Themes",
+      "category": "Apps",
+      "description": "Interactive gallery of 16 print-ready A4 resume themes with live previews, JSON editing, and standalone HTML/PDF export.",
+      "icon": "document",
+      "accent": "#10b981",
+      "featured": true
+    },
     "brick-breaker": {
       "title": "Brick Breaker",
       "category": "Games",

@@ -18,6 +18,7 @@ A central GitHub Pages dashboard that discovers, tracks, and monitors every othe
 | --- | --- | --- | --- |
 | CareerVault | Apps | https://jnad95.github.io/careervault/ | [careervault](https://github.com/jnad95/careervault) |
 | Resume Analyzer | Apps | https://jnad95.github.io/resume-analyzer/ | [resume-analyzer](https://github.com/jnad95/resume-analyzer) |
+| Resume Themes | Apps | https://jnad95.github.io/resume-themes/ | [resume-themes](https://github.com/jnad95/resume-themes) |
 | Brick Breaker | Games | https://jnad95.github.io/brick-breaker/ | [brick-breaker](https://github.com/jnad95/brick-breaker) |
 | Tetris | Games | https://jnad95.github.io/tetris/ | [tetris](https://github.com/jnad95/tetris) |
 | Pac-Man: Neon Maze | Games | https://jnad95.github.io/pacman-neon-maze/ | [pacman-neon-maze](https://github.com/jnad95/pacman-neon-maze) |
