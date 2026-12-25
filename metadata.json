@@ -59,13 +59,13 @@
       "featured": false
     },
     "jnad95.github.io": {
-      "title": "Portfolio / Resume (Legacy)",
+      "title": "Portfolio / Resume",
       "category": "Sites",
-      "description": "Original GitHub Pages user site hosting a Jekyll Markdown resume and project overview from 2020.",
+      "description": "Personal resume & portfolio site for Aditya Jain (SDE-II at Amazon) with experience, skills, projects, and print-to-PDF support.",
       "icon": "globe",
-      "accent": "#94a3b8",
-      "featured": false,
-      "legacy": true
+      "accent": "#38bdf8",
+      "featured": true,
+      "legacy": false
     }
   }
 }

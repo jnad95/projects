@@ -1,10 +1,32 @@
 {
   "username": "jnad95",
-  "generated_at": "2026-12-25T09:23:46Z",
+  "generated_at": "2026-12-25T09:28:10Z",
   "source": "script",
   "total": 8,
   "online": 8,
   "sites": [
+    {
+      "name": "jnad95.github.io",
+      "title": "Portfolio / Resume",
+      "page_title": "Aditya Jain | jnad95.github.io",
+      "category": "Sites",
+      "description": "Personal resume & portfolio site for Aditya Jain (SDE-II at Amazon) with experience, skills, projects, and print-to-PDF support.",
+      "pages_url": "https://jnad95.github.io/",
+      "repo_url": "https://github.com/jnad95/jnad95.github.io",
+      "language": "HTML",
+      "stars": 1,
+      "default_branch": "master",
+      "build_type": "legacy",
+      "pushed_at": "2026-12-25T09:28:00Z",
+      "updated_at": "2026-12-25T09:28:04Z",
+      "archived": false,
+      "http_status": 200,
+      "online": true,
+      "icon": "globe",
+      "accent": "#38bdf8",
+      "featured": true,
+      "legacy": false
+    },
     {
       "name": "careervault",
       "title": "CareerVault",
@@ -158,28 +180,6 @@
       "accent": "#34d399",
       "featured": false,
       "legacy": false
-    },
-    {
-      "name": "jnad95.github.io",
-      "title": "Portfolio / Resume (Legacy)",
-      "page_title": "Aditya Jain | jnad95.github.io",
-      "category": "Sites",
-      "description": "Original GitHub Pages user site hosting a Jekyll Markdown resume and project overview from 2020.",
-      "pages_url": "https://jnad95.github.io/",
-      "repo_url": "https://github.com/jnad95/jnad95.github.io",
-      "language": "Jekyll",
-      "stars": 1,
-      "default_branch": "master",
-      "build_type": "legacy",
-      "pushed_at": "2020-08-15T19:01:41Z",
-      "updated_at": "2023-03-05T01:38:02Z",
-      "archived": false,
-      "http_status": 200,
-      "online": true,
-      "icon": "globe",
-      "accent": "#94a3b8",
-      "featured": false,
-      "legacy": true
     }
   ]
 }

@@ -23,7 +23,7 @@ A central GitHub Pages dashboard that discovers, tracks, and monitors every othe
 | Pac-Man: Neon Maze | Games | https://jnad95.github.io/pacman-neon-maze/ | [pacman-neon-maze](https://github.com/jnad95/pacman-neon-maze) |
 | Neon Pinball | Games | https://jnad95.github.io/neon-pinball/ | [neon-pinball](https://github.com/jnad95/neon-pinball) |
 | Wild Serpent (Snake) | Games | https://jnad95.github.io/snake-game/ | [snake-game](https://github.com/jnad95/snake-game) |
-| Portfolio / Resume (Legacy) | Sites | https://jnad95.github.io/ | [jnad95.github.io](https://github.com/jnad95/jnad95.github.io) |
+| Portfolio / Resume | Sites | https://jnad95.github.io/ | [jnad95.github.io](https://github.com/jnad95/jnad95.github.io) |
 
 ## Local Preview
 
