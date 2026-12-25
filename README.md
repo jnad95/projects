@@ -24,7 +24,6 @@ A central GitHub Pages dashboard that discovers, tracks, and monitors every othe
 | Neon Pinball | Games | https://jnad95.github.io/neon-pinball/ | [neon-pinball](https://github.com/jnad95/neon-pinball) |
 | Wild Serpent (Snake) | Games | https://jnad95.github.io/snake-game/ | [snake-game](https://github.com/jnad95/snake-game) |
 | Portfolio / Resume (Legacy) | Sites | https://jnad95.github.io/ | [jnad95.github.io](https://github.com/jnad95/jnad95.github.io) |
-| h.github.io (Legacy) | Sites | https://jnad95.github.io/h.github.io/ | [h.github.io](https://github.com/jnad95/h.github.io) |
 
 ## Local Preview
 

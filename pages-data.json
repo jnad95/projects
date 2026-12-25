@@ -1,9 +1,9 @@
 {
   "username": "jnad95",
-  "generated_at": "2026-12-25T05:36:56Z",
+  "generated_at": "2026-12-25T09:23:46Z",
   "source": "script",
-  "total": 9,
-  "online": 9,
+  "total": 8,
+  "online": 8,
   "sites": [
     {
       "name": "careervault",
@@ -178,28 +178,6 @@
       "online": true,
       "icon": "globe",
       "accent": "#94a3b8",
-      "featured": false,
-      "legacy": true
-    },
-    {
-      "name": "h.github.io",
-      "title": "h.github.io (Legacy)",
-      "page_title": "Welcome to GitHub Pages | h.github.io",
-      "category": "Sites",
-      "description": "Default Jekyll GitHub Pages template site created in 2020.",
-      "pages_url": "https://jnad95.github.io/h.github.io/",
-      "repo_url": "https://github.com/jnad95/h.github.io",
-      "language": "Jekyll",
-      "stars": 1,
-      "default_branch": "master",
-      "build_type": "legacy",
-      "pushed_at": "2020-06-27T00:30:27Z",
-      "updated_at": "2023-03-05T01:38:02Z",
-      "archived": false,
-      "http_status": 200,
-      "online": true,
-      "icon": "archive",
-      "accent": "#64748b",
       "featured": false,
       "legacy": true
     }
