@@ -1,0 +1,80 @@
+{
+  "username": "jnad95",
+  "excluded_repos": ["projects"],
+  "overrides": {
+    "careervault": {
+      "title": "CareerVault",
+      "category": "Apps",
+      "description": "A local-first career achievement vault, resume generator, and standalone resume website builder.",
+      "icon": "briefcase",
+      "accent": "#38bdf8",
+      "featured": true
+    },
+    "resume-analyzer": {
+      "title": "Resume Analyzer",
+      "category": "Apps",
+      "description": "Client-side resume analyzer, editor, and builder with 10 templates, JD match scoring, and PDF/HTML/TXT export.",
+      "icon": "document",
+      "accent": "#a78bfa",
+      "featured": true
+    },
+    "brick-breaker": {
+      "title": "Brick Breaker",
+      "category": "Games",
+      "description": "Standalone HTML5 Canvas Brick Breaker game with progressive ball speed, particle effects, and a 44-test iframe harness.",
+      "icon": "bricks",
+      "accent": "#f97316",
+      "featured": false
+    },
+    "tetris": {
+      "title": "Tetris",
+      "category": "Games",
+      "description": "Classic 10×20 Tetris with 7-bag randomizer, ghost piece preview, hold piece, next queue, and persistent high scores.",
+      "icon": "tetris",
+      "accent": "#22d3ee",
+      "featured": false
+    },
+    "pacman-neon-maze": {
+      "title": "Pac-Man: Neon Maze",
+      "category": "Games",
+      "description": "Arcade maze game with custom sprite assets, scatter/chase ghost AI, power orbs, bonus fruit, and touch/keyboard controls.",
+      "icon": "pacman",
+      "accent": "#facc15",
+      "featured": false
+    },
+    "neon-pinball": {
+      "title": "Neon Pinball",
+      "category": "Games",
+      "description": "Real-time HTML5 Canvas pinball with flippers, bumpers, ball save, combos, multiball, drop targets, and Web Audio SFX.",
+      "icon": "pinball",
+      "accent": "#ec4899",
+      "featured": false
+    },
+    "snake-game": {
+      "title": "Wild Serpent (Snake)",
+      "category": "Games",
+      "description": "Stone-maze browser Snake game with apple scoring, pause/restart controls, and an optional Python terminal version.",
+      "icon": "snake",
+      "accent": "#34d399",
+      "featured": false
+    },
+    "jnad95.github.io": {
+      "title": "Portfolio / Resume (Legacy)",
+      "category": "Sites",
+      "description": "Original GitHub Pages user site hosting a Jekyll Markdown resume and project overview from 2020.",
+      "icon": "globe",
+      "accent": "#94a3b8",
+      "featured": false,
+      "legacy": true
+    },
+    "h.github.io": {
+      "title": "h.github.io (Legacy)",
+      "category": "Sites",
+      "description": "Default Jekyll GitHub Pages template site created in 2020.",
+      "icon": "archive",
+      "accent": "#64748b",
+      "featured": false,
+      "legacy": true
+    }
+  }
+}
